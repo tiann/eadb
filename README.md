@@ -1,5 +1,7 @@
 # eadb - eBPF Android Debug Bridge 
 
+> 简体中文简介：eBPF 版 Android 调试桥：在 Android 上跑 BCC / bpftrace / bpftool
+
 eadb provides a powerful Linux shell environment where one can run [BCC](https://github.com/iovisor/bcc) / [bpftrace](https://github.com/iovisor/bpftrace) / [bpftool](https://github.com/libbpf/bpftool) on Android device.
 
 ## Usage
